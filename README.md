@@ -206,4 +206,4 @@ The configuration parser, the output writer, and the terminal display are separa
 
 ### Use of AI
 
-AI tools were used as an assistant, and a READMER generator only, everytihng was totatlly written in hand EXCEPT SOME WORK AT THE END not as a replacement for understanding the code. Everything generated was reviewed, tested, and could be explained by both team members.
+AI tools were used as an assistant, and a README generator only, everything was totally written by hand EXCEPT SOME WORK AT THE END not as a replacement for understanding the code. Everything generated was reviewed, tested, and could be explained by both team members.

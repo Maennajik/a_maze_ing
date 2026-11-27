@@ -94,6 +94,7 @@ while True:
             draw_maze(maze, color_count % 3)
 
     elif choice == '4':
+        subprocess.run('clear', check=True)
         break
     else:
         print('Invalid choice')
